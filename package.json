@@ -1,0 +1,18 @@
+{
+  "name": "fakestore-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:headless": "cypress run --headless --browser electron",
+    "test:open": "cypress open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.16.0",
+    "typescript": "^6.0.3"
+  }
+}
